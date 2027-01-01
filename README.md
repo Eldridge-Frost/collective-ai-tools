@@ -311,6 +311,7 @@ Use these hashtags in search to filter out the tools
 - [Phind](https://www.phind.com/) - An AI-powered coding and technical assistant, making complex tasks simpler. `#freemium`
 - [Poe](https://poe.com/) - Platform that lets you chat with multiple AI models in one place. `#freemium`
 - [Whizi](https://whizi.io/) - Chat with GPT-5.6 Sol, Claude, Gemini, Grok, DeepSeek and Perplexity in one app; switch models mid-chat and import your ChatGPT history. `#paid`
+- [Reveries](https://github.com/Eldridge-Frost/reveries) - Adult human-sized android companion Veronica (bring your own key or local model) built on time to first memory (first real memory in one tap, in reach next chat), a temporal bridge (prompt discipline plus a plain-text record any future model reads exactly across model swaps; corrections supersede, never erase) and an emotion ocean engine (living gauges colour how she speaks, with a shared-day energy cost), plus stars/pins, automatic summarization, Lucy's tape, thoughts and sparks; free on GitHub ($5 minimum pay-what-you-want on itch.io), CC BY-NC-ND source-available, not open source. `#free` `#android`
 - [Qwen Chat](https://tongyi.aliyun.com/qianwen/) - Multimodal Tongyi model experience platform. 61 `#free`
 - [Sammi: AI Girlfriend](https://sammiai.app/) - Android fictional AI character chat with voice interaction, customization and creative roleplay; free download with in-app purchases. `#android` `#roleplay` `#freemium`
 - [Saylo](https://saylo.ai/) - Imaginative space for interactive story games. 69 `#free`
@@ -326,6 +327,7 @@ Use these hashtags in search to filter out the tools
 - [Tidio](https://www.tidio.com/) - Tidio Live Chat & AI Chatbots , Accelerate your growth with AI customer service `#freemium`
 - [Tongyi Xingchen](https://tongyi.aliyun.com/xingchen/) - Role-playing and scenario-based dialogue. `#free`
 - [Wanderboat](https://wanderboat.ai/) - Travel and local life exploration assistant. 53 `#free`
+- [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) - Male AI friend (bring your own key or local model) built on time to first memory (first real memory in one tap, in reach next chat) and a temporal bridge (prompt discipline plus a plain-text record any future model reads exactly across model swaps; corrections supersede, never erase), plus stars/pins, automatic summarization, Lucy's tape, thoughts, sparks and a Hotline voice mode; free on GitHub ($5 minimum pay-what-you-want on itch.io), CC BY-NC-ND source-available, not open source. `#free` `#android`
 - [Yingshi AI](https://yingshi.ai/) - Conch video prompt and video generator. 66 `#free`
 - [You.com](https://you.com/) - AI search engine with chat capabilities and real-time information. `#freemium`
 - [unbottled.ai](https://unbottled.ai/) - Uncensored AI chat with mainstream, open and uncensored models; you pick the filter level per chat. `#freemium`
